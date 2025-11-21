@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python debug",
+      "type": "debugpy",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}/.venv/bin/python3",
+      "program": "src/main.py",
+      "args": [],
+      "console": "integratedTerminal",
+      "consoleTitle": "Python debug",
+      "justMyCode": false,
+      "env": {
+        "FOO": "BAR",
+      },
+    },
+  ]
+}
